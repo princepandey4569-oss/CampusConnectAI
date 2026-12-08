@@ -1,0 +1,21 @@
+event_id,event_name,category,date,time,venue,description,registration_fee,organizer
+E001,AI and Machine Learning Workshop,Technical,2026-12-10,10:00 AM,Seminar Hall,Learn the fundamentals of Artificial Intelligence and Machine Learning,0,AI Club
+E002,24 Hour Hackathon,Technical,2026-12-12,09:00 AM,Computer Lab 3,Build innovative software solutions with your team,100,Code Club
+E003,Web Development Bootcamp,Technical,2026-12-14,11:00 AM,Lab 2,Learn HTML CSS and JavaScript through practical activities,0,Web Club
+E004,Annual Cultural Fest,Cultural,2026-12-15,04:00 PM,Main Ground,Enjoy music dance and cultural performances,200,Cultural Committee
+E005,Cricket Tournament,Sports,2026-12-17,09:00 AM,Sports Ground,Interdepartmental cricket tournament,50,Sports Club
+E006,Photography Competition,Creative,2026-12-18,02:00 PM,Auditorium,Capture creative photographs based on the given theme,0,Photography Club
+E007,Cyber Security Awareness,Technical,2026-12-20,10:30 AM,Seminar Hall,Understand cybersecurity and online safety,0,Cyber Club
+E008,Robotics Workshop,Technical,2026-12-22,11:00 AM,Innovation Lab,Explore robotics and automation technologies,150,Robotics Club
+E009,Football Championship,Sports,2026-12-23,09:00 AM,Football Ground,Interdepartmental football competition,50,Sports Club
+E010,Entrepreneurship Seminar,Management,2026-12-26,01:00 PM,Conference Hall,Learn startup strategies and business development,0,Entrepreneurship Cell
+E011,Python Programming Contest,Technical,2026-12-28,10:00 AM,Computer Lab 1,Test your Python programming and problem solving skills,0,Code Club
+E012,Music Night,Cultural,2026-12-29,06:00 PM,Main Ground,Live music and student performances,100,Cultural Committee
+E013,Data Science Workshop,Technical,2027-01-05,10:00 AM,Seminar Hall,Introduction to data science and data analysis,0,AI Club
+E014,Basketball Tournament,Sports,2027-01-07,09:00 AM,Basketball Court,Interdepartmental basketball tournament,50,Sports Club
+E015,UI UX Design Challenge,Creative,2027-01-10,11:00 AM,Design Lab,Create innovative user interface designs,0,Design Club
+E016,Cloud Computing Seminar,Technical,2027-01-12,02:00 PM,Seminar Hall,Introduction to cloud infrastructure and services,0,Cloud Club
+E017,Photography Walk,Creative,2027-01-15,07:00 AM,Campus Garden,Explore campus photography opportunities,0,Photography Club
+E018,Intercollege Debate,Cultural,2027-01-18,10:00 AM,Auditorium,Participate in an intercollege debate competition,0,Debate Club
+E019,Mobile App Development Workshop,Technical,2027-01-20,11:00 AM,Lab 3,Learn mobile application development concepts,100,Tech Club
+E020,Annual Sports Day,Sports,2027-01-25,09:00 AM,Sports Ground,Annual college sports celebration,0,Sports Committee
